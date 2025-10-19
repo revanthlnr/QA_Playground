@@ -1,0 +1,17 @@
+{
+  "name": "qa_playground",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+  "test": "npx cucumber-js",
+  "test:feature": "npx cucumber-js features/dynamicTable/dynamicTable.feature",
+  "report": "node report/generateReport.js",
+  "test:full": "npm run test && npm run report"
+},
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.56.1",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "playwright": "^1.55.0"
+  }
+}
